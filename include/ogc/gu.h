@@ -419,6 +419,7 @@ void ps_guMtxRotRad(Mtx mt,char axis,f32 rad);
 void ps_guMtxRotTrig(Mtx mt,char axis,f32 sinA,f32 cosA);
 void ps_guMtxRotAxisRad(Mtx mt,const guVector *axis,f32 rad);
 void ps_guMtxReflect(Mtx m,const guVector *p,const guVector *n);
+void ps_guMtxQuat(Mtx m,const guQuaternion *a);
 #endif	//GEKKO
 
 void guMtx44Identity(Mtx44 mt);
@@ -508,7 +509,7 @@ void guMtx44RotAxisRad(Mtx44 mt,const guVector *axis,f32 rad);
 #define guMtxRotTrig			ps_guMtxRotTrig
 #define guMtxRotAxisRad			ps_guMtxRotAxisRad
 #define guMtxReflect			ps_guMtxReflect
-#define guMtxQuat				c_guMtxQuat
+#define guMtxQuat				ps_guMtxQuat
 
 #endif //MTX_USE_PS
 
