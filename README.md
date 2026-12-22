@@ -4,8 +4,10 @@
 
 **libogc2** contains wide-ranging fixes and additions to most subsystems of libogc, provides hardware enablement for most new (and old) Nintendo GameCube accessories on the market or in prototype stage, and enables greater interoperability with [Swiss](https://libogc2.org/wiki/Interactions-with-Swiss).
 
-It is largely API compatible with libogc 2.1.0 and earlier.  
-If using an emulator, Dolphin 2512 is the minimum needed to avoid significant issues.
+It is largely API compatible with libogc 2.1.0 and earlier.
+
+If using an emulator, Dolphin 2512 is the minimum needed to avoid significant problems.  
+[dolphin-emu/dolphin#15101](https://dolp.in/pr15101) is required for working Broadband Adapter emulation.
 
 ## Projects using libogc2
 
@@ -39,8 +41,8 @@ If using an emulator, Dolphin 2512 is the minimum needed to avoid significant is
 
 - [ftpii](https://github.com/leo60228/ftpii) by **@leo60228** - FTP server
 - [MPlayer CE](https://github.com/SuperrSonic/mplayer-ce-libogc2) by **@SuperrSonic** - Media player
-- [NeoCD RX](https://github.com/TriVoxel/NeoCDRX) by **@TriVoxel** - Neo Geo CD emulator
-- [Neverball](https://github.com/extremscorner/neverball) by **@mardy** - Rolling ball game
+- [NeoCD RX](https://github.com/janky-jayne/NeoCDRX) by **@janky-jayne** - Neo Geo CD emulator
+- [Neverball](https://github.com/gc-forever/neverball) by **@mardy** - Rolling ball game
 - [Nicky Boom](https://github.com/emukidid/Nicky-Boum) by **@emukidid** - Side-scrolling platform game
 - [Raptor: Call of the Shadows](https://github.com/RetroGamer02/raptor-consoles/tree/bswap-sys) by **@RetroGamer02** - Vertically scrolling shooter game
 - [RetroArch](https://github.com/SuperrSonic/RA-GCN) by **@SuperrSonic** - Multi-system emulator
